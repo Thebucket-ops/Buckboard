@@ -4,12 +4,16 @@ The buckboard is a 60% keyboard with a integrated joystick that simulates the ar
 This project uses a raspberry pi pico as microcontroller.
 Altough the project offers a pcb for the keyboard, the case is made for hand wired keyboard and it should be used just for reference on how to wire up everything (still you could use the pcb, you just need to make some adjustments to the bottom part of the case)
 
+## **DISCLAIMER**
+- This project has not yet been built, so i cant 100% guarantee it'll work without any problems
+- The PCB folder is deprecated as I decided to change it into a wired keyboard instead of one with a pcb, the only reason its still there is because it is useful for wiring.
+
 ## **CASE**
 
 the case 3d files can be found in /case
 
-![front of the fredboard v2](/images/render1.png "render 1")
-![back of the fredboard v2](/images/render2.png "render 2")
+![render1](/images/render1.png "render 1")
+![render2](/images/render2.png "render 2")
 
 ## **SCHEMATIC**
 
@@ -19,7 +23,7 @@ This is the schematich for the wiring of the keyboard, each key has its own key 
 Each key has to be placed accordingly to how its shown below, the pcb layout is also helpful for wiring so look at it while you wire the keyboard
 ![pcb](/images/pcb.png "pcb")
 
-THIS IS A WIRED KEYBOARD, THE PCB, ALTOUGH PROBABLY WORKING, IS JUST FOR REFERENCE IN WIRING
+AGAIN THIS IS A WIRED KEYBOARD, THE PCB IN THE FILES IS JUST FOR REFERENCE IN WIRING
 
 ## **WIRING**
 
@@ -54,16 +58,24 @@ All files can be found on /firmware.
 To flash the firmware simply turn on the devboard on bootloader mode and drag the uf2 file in the devboard.
 
 ## **ASSEMBLY**
-- flash the pi pico by plugging it to the pc and dragging the firmware into the new flash drive that comes up, the pico should reboot itself and now have the firmware installed, disconnect it from the pc and place it inside the base of the keyboard
-- wire each end of the buttons and the rotary encoder as indicated above, for a general recommendation start by making the key related connections and then solder them to the pico, (make sure to wire diodes the correct way!)
+
+- flash the pi pico by plugging it to the pc and dragging the firmware into the new drive that comes up, the pico drive's page close itself automatically and now you should have the firmware installed.
+- disconnect it from the pc and place it inside the base of the keyboard. 
+- Place it on the top center side of the base and align the 4 cilinders to the pico's holes so that it stays in place
+- wire each end of the buttons and the rotary encoder (as indicated above in WIRING and SCHEMATIC )
+- REMEMBER, left pin of the key for connecting the key's columns, right pin to a diode and then the key's row
+- For a general recommendation start by making the key related connections and then solder them to the pico, (make sure to wire diodes the correct way!)
 - put each button on its designated place on the base, by plugging them in the various holes on it 
 - if you have stabilizers put them in the correct holes in the base (though they are not necessary) 
-- insert 4 M3 heatsets in the holes designated for the joystick module, place the module on top, and screw it on the base
-- place the oled screen, if the module fails to maintain the correct position tape it to the top part of the case
-- finish wiring all non key-related pins to the pico
+- insert 4 M3 heatsets in the holes designated for the joystick module using a soldering iron, place the module on top, and screw it on the base with M3 screws
+- place the oled screen below the hole in the middle of the top part of the case
+- if the module fails to maintain the correct position tape it to the top part of the case
+- finish wiring all non key-related pins to the pico (indicated above in WIRING)
 - plug the keyboard to the pc and test it
-- Once you wired everything up on the base of the keyboard and are sure that it is working, insert 4 M3 heatset inserts at the angles where theres a hole, then place the top part on top of it and put M3 screws on the holes, easy as that!
+- Once you wired everything up on the base of the keyboard and are sure that it is working, insert 4 M3 heatset inserts at the angles where theres a hole using a soldering iron, then place the top part on top of it and put M3 screws on the holes, easy as that!
 - If all is good, congratulations! you can now enjoy your new keyboard!
+
+- I will provide additional images to guide the building of the project once I actually build it
 
 ## **BOM**
 
@@ -81,5 +93,7 @@ To flash the firmware simply turn on the devboard on bootloader mode and drag th
 | keycaps | - | ~26$ | [here](https://www.amazon.it/gp/product/B0B4JV49DG?smid=A11IL2PNWYJU7H&psc=1)|
 | M3 heatsets | 8 | ~12$ |[here](https://www.amazon.com/Yaocom-Inserts-Threaded-Printing-Components/dp/B0DG59PW2R?channelId=500&clpRedir=Y&dib=eyJ2IjoiMSJ9.SJzCri0pQv_X1l8T5HZNmhiERIvQa8-msciS0QjTPAAhwd-rgVraRyeVxwQswfFlTd-YjCdCxFA3uJT-WnFuCrRSsE8dhjOZpUUprgR1cfoTzq1Q_Tc8Nl9N8KFkX29zl6zpxDuSCNoEWGGZyBKIbg47WtB0rHKXu9jUBiBlKqYH_aXuXq-MXTVDc8t9dM4exIGqqru5plqp-oe-yoPZXBhPLfcgq2xvU6euz2HkbEM.8IDSfozTuAeDs0d2bs2na-BcYKvdRxWLaIGJFWL3sXA&dib_tag=se&keywords=m3%2Bheat%2Bset%2Binserts&plpRedirect=mhFallback&qid=1794778078&sr=8-4&th=1)|
 | M3 screws | 8 |~10$|[here](https://www.amazon.com/Fgruh-1080PCS-Assortment-Washers-Assorted/dp/B0GHVDC8GD?crid=N9P473UEXQ9H&dib=eyJ2IjoiMSJ9.En-cw9LGpyMP8MWA4ypWPuurA7GrGZhvM3fh7U9ppxjOsNRq7P8c7RDW2qpPU5oTlHxI3HoDUXPVRXCMtwAOJCdlpnzuByiK7LyA2fRj6EmCteY_hlAqTe1dKDeQlTli8js5z0TjQj1mtXBetV1YAduoZbacMCqud0ZOvlQdwyb4kNuLzWrDQlLsKzTwKwKT8DgOpBhsrBHNwAgkF4N1pEknRZqXFkgy2R6mXASmtSs.AYIM6Z74ONT_ssLyxCwJoZqhqEAX0Xfx2zuyQ1slWXY&dib_tag=se&keywords=m3%2Bscrews&qid=1794778182&sprefix=m3%2Bscres%2Caps%2C439&sr=8-3&th=1)|
-|Total|-|~149$|-|
- Prices may vary based on your region and time
+| 3d print of the case | Total weight: 1287.12 g | ~32$ | calculated using as spool a 21.99$ 1kg PLA  [here](https://www.amazon.it/OVERTURE-Costruisci-Superficie-Precisione-Dimensionale/dp/B08X6G2HGT?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=20UELQ7ESVUL0&dib=eyJ2IjoiMSJ9.cewhVs2oA2OmN-L0_KGrTPTzGLCybfyUp2hpd1P1u7PxMwgjEvx_Yz3jWlUHjHQaI_256jINbmnu9zRRvjgwSpHzCk0yjf-BVAbg-TVHxiaiNadKMlzzUkkbXhKmokCfdP04zMIeuhhK9CaJSt328V1FPlKlfpltClwgJ2m231TK8dcxfqWEsMF-eqQSwdVxa8UIY60-IvDTz9HYB1lLgUywDProuxbVrD1KrinNQkMFs7hKpDdV6I6lnG6WzesdIKwAxpurDbQGNhSUxCApU6OeYiY9D-nOxJg39G1vZ3s.qGbbMHkMRKPz18SVtcxwVmKKZUrOocCRiEbCZk0DJ9g&dib_tag=se&keywords=PLA&qid=1797613059&sprefix=pla%2Caps%2C161&sr=8-40&th=1) |
+|Total|-|~180$|-|
+ Prices may vary based on your region and time, last time updated 18/12/2026
+ You can also find the list on the /bom.csv!
