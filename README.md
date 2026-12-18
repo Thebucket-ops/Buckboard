@@ -57,7 +57,7 @@ The firmware for the board is made in qmk, the keymap offered has the italian la
 All files can be found on /firmware.
 To flash the firmware simply turn on the devboard on bootloader mode and drag the uf2 file in the devboard.
 
-## **ASSEMBLY**
+## **ASSEMBLY GUIDE**
 
 - flash the pi pico by plugging it to the pc and dragging the firmware into the new drive that comes up, the pico drive's page close itself automatically and now you should have the firmware installed.
 - disconnect it from the pc and place it inside the base of the keyboard. 
